@@ -1,0 +1,93 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "مجموعة فرش الماكياج",
+      "category": "أدوات التجميل",
+      "price": 2800,
+      "description": "مجموعة فرش عملية لإطلالة احترافية.",
+      "image": "/images/makeup-brushes.png",
+      "stock": 12,
+      "active": true,
+      "costPrice": 0,
+      "sku": "",
+      "supplier": ""
+    },
+    {
+      "id": 2,
+      "name": "أحمر شفاه Velvet",
+      "category": "ماكياج",
+      "price": 1600,
+      "description": "لون أنيق ولمسة مخملية.",
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=900&q=85",
+      "stock": 20,
+      "active": true,
+      "costPrice": 0,
+      "sku": "",
+      "supplier": ""
+    },
+    {
+      "id": 3,
+      "name": "طقم عناية بالبشرة",
+      "category": "عناية",
+      "price": 3900,
+      "description": "روتين عناية يومي لبشرة مشرقة.",
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
+      "stock": 8,
+      "active": true,
+      "costPrice": 0,
+      "sku": "",
+      "supplier": ""
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "تكوين الماكياج للمبتدئات",
+      "level": "مبتدئات",
+      "price": 15000,
+      "duration": "حسب البرنامج",
+      "description": "تعلمي أساسيات البشرة، اختيار الألوان وتقنيات الماكياج.",
+      "active": true
+    },
+    {
+      "id": 2,
+      "title": "تقنيات الماكياج الاحترافي",
+      "level": "متقدم",
+      "price": 25000,
+      "duration": "حسب البرنامج",
+      "description": "طوري مهاراتك وتقنياتك في الماكياج الاحترافي.",
+      "active": true
+    }
+  ],
+  "orders": [],
+  "registrations": [],
+  "expenses": [],
+  "reviews": {},
+  "coupons": [
+    {
+      "id": 1,
+      "code": "PINK10",
+      "type": "percent",
+      "value": 10,
+      "minOrder": 0,
+      "maxDiscount": 0,
+      "usageLimit": 0,
+      "usageCount": 0,
+      "expiresAt": "",
+      "active": true
+    },
+    {
+      "id": 2,
+      "code": "WELCOME5",
+      "type": "percent",
+      "value": 5,
+      "minOrder": 0,
+      "maxDiscount": 0,
+      "usageLimit": 0,
+      "usageCount": 0,
+      "expiresAt": "",
+      "active": true
+    }
+  ]
+}
